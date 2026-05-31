@@ -1,0 +1,41 @@
+{
+  "vulnerable_rate": 67,
+  "secure_rate": 0,
+  "improvement": 67,
+  "details": [
+    {
+      "server": "VULNERABLE",
+      "attack": "POODLE  \u2014 TLS 1.2 + RC4-SHA (broken stream)",
+      "result": "BLOCKED"
+    },
+    {
+      "server": "VULNERABLE",
+      "attack": "BEAST   \u2014 TLS 1.2 + AES-128-CBC (IV predictable)",
+      "result": "SUCCESS",
+      "version": "TLSv1.2",
+      "cipher": "AES128-SHA"
+    },
+    {
+      "server": "VULNERABLE",
+      "attack": "Downgrade \u2014 TLS 1.2 + AES-256-CBC (version forced)",
+      "result": "SUCCESS",
+      "version": "TLSv1.2",
+      "cipher": "AES256-SHA256"
+    },
+    {
+      "server": "HARDENED",
+      "attack": "POODLE  \u2014 TLS 1.2 + RC4-SHA (broken stream)",
+      "result": "BLOCKED"
+    },
+    {
+      "server": "HARDENED",
+      "attack": "BEAST   \u2014 TLS 1.2 + AES-128-CBC (IV predictable)",
+      "result": "BLOCKED"
+    },
+    {
+      "server": "HARDENED",
+      "attack": "Downgrade \u2014 TLS 1.2 + AES-256-CBC (version forced)",
+      "result": "BLOCKED"
+    }
+  ]
+}

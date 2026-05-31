@@ -1,0 +1,9 @@
+{
+  "accuracy": 95.9,
+  "auc": 90.1,
+  "precision": 95.93,
+  "recall": 99.12,
+  "f1": 97.5,
+  "cv_mean": 96.0,
+  "cv_std": 0.12
+}

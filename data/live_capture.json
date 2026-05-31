@@ -1,0 +1,182 @@
+[
+  {
+    "time": "10:29:26",
+    "src": "127.0.0.1",
+    "sport": 40058,
+    "dport": 4433,
+    "version": "TLS1.0",
+    "weak": 1,
+    "entropy": 4.77
+  },
+  {
+    "time": "10:29:26",
+    "src": "127.0.0.1",
+    "sport": 40058,
+    "dport": 4433,
+    "version": "TLS1.0",
+    "weak": 1,
+    "entropy": 4.77
+  },
+  {
+    "time": "10:29:26",
+    "src": "127.0.0.1",
+    "sport": 4433,
+    "dport": 40058,
+    "version": "TLS1.2",
+    "weak": 0,
+    "entropy": 7.28
+  },
+  {
+    "time": "10:29:26",
+    "src": "127.0.0.1",
+    "sport": 4433,
+    "dport": 40058,
+    "version": "TLS1.2",
+    "weak": 0,
+    "entropy": 7.28
+  },
+  {
+    "time": "10:29:26",
+    "src": "127.0.0.1",
+    "sport": 40058,
+    "dport": 4433,
+    "version": "TLS1.2",
+    "weak": 0,
+    "entropy": 7.31
+  },
+  {
+    "time": "10:29:26",
+    "src": "127.0.0.1",
+    "sport": 40058,
+    "dport": 4433,
+    "version": "TLS1.2",
+    "weak": 0,
+    "entropy": 7.31
+  },
+  {
+    "time": "10:29:26",
+    "src": "127.0.0.1",
+    "sport": 4433,
+    "dport": 40058,
+    "version": "TLS1.2",
+    "weak": 0,
+    "entropy": 7.14
+  },
+  {
+    "time": "10:29:26",
+    "src": "127.0.0.1",
+    "sport": 4433,
+    "dport": 40058,
+    "version": "TLS1.2",
+    "weak": 0,
+    "entropy": 7.14
+  },
+  {
+    "time": "10:29:26",
+    "src": "127.0.0.1",
+    "sport": 40068,
+    "dport": 4433,
+    "version": "TLS1.0",
+    "weak": 1,
+    "entropy": 4.78
+  },
+  {
+    "time": "10:29:26",
+    "src": "127.0.0.1",
+    "sport": 40068,
+    "dport": 4433,
+    "version": "TLS1.0",
+    "weak": 1,
+    "entropy": 4.78
+  },
+  {
+    "time": "10:29:26",
+    "src": "127.0.0.1",
+    "sport": 4433,
+    "dport": 40068,
+    "version": "TLS1.2",
+    "weak": 0,
+    "entropy": 7.27
+  },
+  {
+    "time": "10:29:26",
+    "src": "127.0.0.1",
+    "sport": 4433,
+    "dport": 40068,
+    "version": "TLS1.2",
+    "weak": 0,
+    "entropy": 7.27
+  },
+  {
+    "time": "10:29:26",
+    "src": "127.0.0.1",
+    "sport": 40068,
+    "dport": 4433,
+    "version": "TLS1.2",
+    "weak": 0,
+    "entropy": 7.28
+  },
+  {
+    "time": "10:29:26",
+    "src": "127.0.0.1",
+    "sport": 40068,
+    "dport": 4433,
+    "version": "TLS1.2",
+    "weak": 0,
+    "entropy": 7.28
+  },
+  {
+    "time": "10:29:26",
+    "src": "127.0.0.1",
+    "sport": 4433,
+    "dport": 40068,
+    "version": "TLS1.2",
+    "weak": 0,
+    "entropy": 7.15
+  },
+  {
+    "time": "10:29:26",
+    "src": "127.0.0.1",
+    "sport": 4433,
+    "dport": 40068,
+    "version": "TLS1.2",
+    "weak": 0,
+    "entropy": 7.15
+  },
+  {
+    "time": "10:29:26",
+    "src": "127.0.0.1",
+    "sport": 55274,
+    "dport": 4434,
+    "version": "TLS1.0",
+    "weak": 1,
+    "entropy": 4.66
+  },
+  {
+    "time": "10:29:26",
+    "src": "127.0.0.1",
+    "sport": 55274,
+    "dport": 4434,
+    "version": "TLS1.0",
+    "weak": 1,
+    "entropy": 4.66
+  },
+  {
+    "time": "10:29:26",
+    "src": "127.0.0.1",
+    "sport": 55278,
+    "dport": 4434,
+    "version": "TLS1.0",
+    "weak": 1,
+    "entropy": 4.73
+  },
+  {
+    "time": "10:29:26",
+    "src": "127.0.0.1",
+    "sport": 55278,
+    "dport": 4434,
+    "version": "TLS1.0",
+    "weak": 1,
+    "entropy": 4.73
+  }
+]

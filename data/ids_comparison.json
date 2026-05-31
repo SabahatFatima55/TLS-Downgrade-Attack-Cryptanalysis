@@ -1,0 +1,18 @@
+{
+  "rule_based": {
+    "accuracy": 88.67,
+    "precision": 94.98,
+    "recall": 90.78,
+    "f1": 92.83,
+    "false_positives": 930,
+    "false_negatives": 1789
+  },
+  "ml_based": {
+    "accuracy": 96.0,
+    "precision": 96.09,
+    "recall": 99.08,
+    "f1": 97.56,
+    "false_positives": 782,
+    "false_negatives": 178
+  }
+}
